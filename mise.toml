@@ -5,7 +5,7 @@ _.file = ".env.local"
 node = "24.15.0"
 bun = "1.4.5"
 doppler = "3.77.1"
-terraform = "1.17.2"
+terraform = "1.17.3"
 "npm:agent-browser" = "0.45.0"
 
 [tasks."browser:setup"]
