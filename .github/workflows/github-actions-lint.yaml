@@ -12,4 +12,4 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-    uses: s-hirano-ist/s-templates/.github/workflows/github-actions-lint.yaml@554d79681fd4782eec4fd307cc11bcd22acdaa8c # main
+    uses: s-hirano-ist/s-templates/.github/workflows/github-actions-lint.yaml@7fc32d306f14c3fe29e3159d679c5c7f4db1f421 # main
