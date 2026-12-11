@@ -84,7 +84,15 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss(), thirdPartyNotices()],
   },
-  integrations: [react({ include: ["**/react/*"] }), sitemap()],
+  integrations: [
+    react({ include: ["**/react/*"] }),
+    sitemap({
+      filter: page =>
+        !["/fuyutabi/mission/", "/fuyutabi/mission"].includes(
+          new URL(page).pathname,
+        ),
+    }),
+  ],
   markdown: {
     processor: satteri({
       hastPlugins: [satteriHeadingIdsPlugin(), headingLinksPlugin],
