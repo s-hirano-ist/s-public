@@ -1,3 +1,7 @@
+---
+import { missions } from "@data/fuyutabi-missions";
+---
+
 <!doctype html>
 <html lang="ja">
   <head>
@@ -17,36 +21,34 @@
       </p>
       <button type="button" hidden>お題を3つ引く</button>
       <noscript><p>お題を引くにはJavaScriptを有効にしてください。</p></noscript>
-      <section aria-live="polite" tabindex="-1">
-        <h2 hidden>あなたのお題</h2>
-        <ol hidden></ol>
+      <section id="mission-result" aria-live="polite" tabindex="-1" hidden>
+        <h2>あなたのお題</h2>
+        <ol></ol>
+        <p class="screenshot-note">
+          あとで見返せるように、スクリーンショットを撮ってね。
+        </p>
+      </section>
+      <section class="candidates" aria-labelledby="mission-candidates-heading">
+        <h2 id="mission-candidates-heading">
+          お題の候補（全{missions.length}件）
+        </h2>
+        <ul>
+          {missions.map(mission => <li>{mission}</li>)}
+        </ul>
       </section>
     </main>
   </body>
 </html>
 
 <script>
-const missions = [
-  "海や窓に反射する冬の光",
-  "相手が何かに見入っている後ろ姿",
-  "風で揺れているもの",
-  "つい足を止めた小道",
-  "手のひらに収まる旅の土産",
-  "遠くに一つだけ見える灯り",
-  "並べて置かれた二人の持ち物",
-  "いつもの道では見かけない模様",
-  "湯気が立つ一皿",
-  "足元で見つけた小さな季節の変化",
-  "離れたところから眺めた旅先の乗り物",
-  "帰り道に最後に振り返った景色",
-];
+import { missions } from "@data/fuyutabi-missions";
+
 const storageKey = "fuyutabi:mission";
 const button = document.querySelector("button");
-const result = document.querySelector("section");
-const heading = result?.querySelector("h2");
+const result = document.getElementById("mission-result");
 const list = result?.querySelector("ol");
 
-if (button && result && heading && list) {
+if (button && result && list) {
   const showMissions = (selection: string[]) => {
     list.replaceChildren(
       ...selection.map(mission => {
@@ -55,8 +57,7 @@ if (button && result && heading && list) {
         return item;
       }),
     );
-    heading.hidden = false;
-    list.hidden = false;
+    result.hidden = false;
     button.hidden = true;
   };
 
@@ -157,7 +158,16 @@ h2 {
   font-size: 1.125rem;
 }
 
-ol {
+.candidates {
+  margin-block-start: 2rem;
+}
+
+.screenshot-note {
+  margin-block: 0.75rem 0;
+}
+
+ol,
+ul {
   margin: 0;
   padding: 0.5rem 1rem 0.5rem 2.25rem;
   border-radius: 0.4rem;
