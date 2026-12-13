@@ -8,27 +8,8 @@ on:
 jobs:
   quality:
     if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
-    runs-on: ubuntu-26.04
-    permissions: {}
-    timeout-minutes: 20
     concurrency:
       group: ${{ github.workflow }}-quality-${{ github.ref }}
       cancel-in-progress: true
-    steps:
-      - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with:
-          persist-credentials: false
-
-      - name: Install Bun via mise
-        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5
-        with:
-          install_args: bun
-
-      - run: bun ci
-      - run: bun run check
-      - run: bun run fmt
-      - run: bun run lint
-      - run: bun run astro build
-        env:
-          GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID }}
+    permissions: {}
+    uses: s-hirano-ist/s-templates/.github/workflows/astro-ci.yaml@ab67d89f0bb8e0cacd9c808824b22cb09a06db3f
