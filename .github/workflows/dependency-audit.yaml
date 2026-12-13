@@ -1,0 +1,23 @@
+name: Dependency audit
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: write
+    uses: s-hirano-ist/s-templates/.github/workflows/dependency-audit.yaml@e939abdf81c4374189623dca5817bb65cb7b1cb7 # main
+    with:
+      package-manager: bun
+      trivy-targets: bun.lock
