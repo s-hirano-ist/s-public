@@ -17,7 +17,7 @@ jobs:
       actions: read
       contents: read
       pull-requests: write
-    uses: s-hirano-ist/s-templates/.github/workflows/dependency-audit.yaml@467fb5dfe60da52f4c0fd9ca2256cad8efab0802
+    uses: s-hirano-ist/s-templates/.github/workflows/dependency-audit.yaml@cc45c295981987662463f093007c89715626d381
     with:
       package-manager: bun
       trivy-targets: bun.lock
