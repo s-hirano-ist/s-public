@@ -12,7 +12,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-    uses: s-hirano-ist/s-templates/.github/workflows/dependency-review.yaml@3a1b022b8d523f5780a60b851f86ae2cb561b0d4
+    uses: s-hirano-ist/s-templates/.github/workflows/dependency-review.yaml@51a849415e39ceb8a061d735236877a70d8c4c94 # main
     with:
       fail-on-severity: high
       deny-licenses: >-
