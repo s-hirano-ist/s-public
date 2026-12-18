@@ -7,7 +7,7 @@
   "packageManager": "bun@1.4.5",
   "scripts": {
     "astro": "astro",
-    "check": "astro check",
+    "check": "astro sync && tsc --noEmit --runExternalCode",
     "dev": "doppler run -- astro dev",
     "build": "doppler run -- astro build",
     "preview": "astro preview",
@@ -30,12 +30,11 @@
     "satori": "0.66.1",
     "sharp": "0.35.6",
     "tailwindcss": "4.3.5",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.12",
+    "@astrojs/ts-content-mapper": "0.2.1",
     "@biomejs/biome": "2.6.11",
-    "@emnapi/runtime": "1.11.3",
     "@tailwindcss/typography": "0.5.20",
     "@types/react": "19.3.4",
     "react": "19.3.1",
