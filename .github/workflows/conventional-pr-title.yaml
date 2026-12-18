@@ -12,4 +12,4 @@ permissions: {}
 
 jobs:
   conventional-pr-title:
-    uses: s-hirano-ist/s-templates/.github/workflows/conventional-pr-title.yaml@0fbe56e27df0e6496009de8f4ee8c88a85235378 # main
+    uses: s-hirano-ist/s-templates/.github/workflows/conventional-pr-title.yaml@d28f11d67a9126dd631c8a50fb121ac3ea11edca # main
