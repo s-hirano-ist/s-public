@@ -11,4 +11,4 @@ jobs:
   renovate-config-validator:
     permissions:
       contents: read
-    uses: s-hirano-ist/s-templates/.github/workflows/renovate-config-validator.yaml@0fbe56e27df0e6496009de8f4ee8c88a85235378 # main
+    uses: s-hirano-ist/s-templates/.github/workflows/renovate-config-validator.yaml@d28f11d67a9126dd631c8a50fb121ac3ea11edca # main
