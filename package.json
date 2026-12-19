@@ -27,7 +27,7 @@
     "@tailwindcss/vite": "4.3.5",
     "astro": "7.5.2",
     "lenis": "1.3.31",
-    "satori": "0.66.1",
+    "satori": "0.67.0",
     "sharp": "0.35.6",
     "tailwindcss": "4.3.5",
     "typescript": "7.1.2"
