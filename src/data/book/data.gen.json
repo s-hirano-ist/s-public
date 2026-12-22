@@ -2117,6 +2117,17 @@
     "rating": 4
   },
   {
+    "ISBN": "9784814400331",
+    "title": "オブジェクト設計スタイルガイド",
+    "googleSubtitle": "",
+    "googleAuthors": ["Matthias Noback"],
+    "googleDescription": "より良いオブジェクト指向のコードを書くためのルールを紹介! オブジェクト設計のベストプラクティスを適用することで、コードの読みやすさ、書きやすさ、メンテナンス性を向上させることができます。本書では、オブジェクトの種類に応じたオブジェクトの構築、メソッドの定義、状態の変更や公開など、設計ルールを説明します。Java、Python、C#など、あらゆるオブジェクト指向言語に適用できるテクニックを、擬似コードを使ってわかりやすく解説します。",
+    "googleImgSrc": "https://books.google.com/books/content?id=lV_yzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "googleHref": "https://books.google.com/books?id=lV_yzwEACAAJ&dq=isbn:9784814400331&hl=&source=gbs_api",
+    "tags": [],
+    "rating": 3
+  },
+  {
     "ISBN": "9784814400737",
     "title": "ドメイン駆動設計をはじめよう",
     "googleSubtitle": "ソフトウェアの実装と事業戦略を結びつける実践技法",
