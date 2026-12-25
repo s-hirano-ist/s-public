@@ -677,6 +677,16 @@
   border: 1px solid var(--p-line);
   background: #ffffff02;
 }
+.portfolio .p-publication-link {
+  display: inline-block;
+  color: var(--p-blue);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.p-publication-link:hover {
+  color: var(--p-text);
+}
 .p-credential-card ol {
   list-style: none;
 }
