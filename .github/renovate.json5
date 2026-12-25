@@ -41,19 +41,6 @@
       'security',
     ],
   },
-  customManagers: [
-    {
-      customType: 'regex',
-      managerFilePatterns: [
-        '/\\.github/workflows/lighthouse\\.yaml$/',
-      ],
-      matchStrings: [
-        '@lhci/cli@(?<currentValue>\\d+\\.\\d+\\.\\d+)',
-      ],
-      depNameTemplate: '@lhci/cli',
-      datasourceTemplate: 'npm',
-    },
-  ],
   packageRules: [
     {
       matchDatasources: [

@@ -7,7 +7,7 @@
   "packageManager": "bun@1.4.5",
   "scripts": {
     "astro": "astro",
-    "check": "astro check",
+    "check": "astro sync && tsc --noEmit --runExternalCode",
     "dev": "doppler run -- astro dev",
     "build": "doppler run -- astro build",
     "preview": "astro preview",
@@ -21,29 +21,29 @@
     "generate:book": "doppler run -- bun script/generate-book-data.ts"
   },
   "dependencies": {
-    "@astrojs/react": "7.1.9",
-    "@astrojs/sitemap": "3.7.6",
-    "@s-hirano-ist/s-ui": "3.0.3",
+    "@astrojs/react": "7.1.10",
+    "@astrojs/sitemap": "3.7.8",
+    "@s-hirano-ist/s-ui": "3.0.7",
     "@tailwindcss/vite": "4.3.5",
-    "astro": "7.4.13",
-    "lenis": "1.3.29",
-    "satori": "0.63.2",
+    "astro": "7.5.2",
+    "lenis": "1.3.31",
+    "satori": "0.67.0",
     "sharp": "0.35.6",
     "tailwindcss": "4.3.5",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.12",
-    "@biomejs/biome": "2.6.9",
-    "@emnapi/runtime": "1.11.3",
+    "@astrojs/ts-content-mapper": "0.2.1",
+    "@biomejs/biome": "2.6.11",
     "@tailwindcss/typography": "0.5.20",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "yaml": "2.9.1"
   },
   "overrides": {
-    "fflate": "0.8.3",
+    "css-what": "8.1.0",
+    "fflate": "0.8.4",
     "postcss-selector-parser": "7.2.1"
   },
   "trustedDependencies": [

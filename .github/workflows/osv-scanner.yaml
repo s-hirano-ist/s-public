@@ -15,9 +15,6 @@ jobs:
       actions: read
       contents: read
       security-events: write
-    uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@32d3cd482bdadfb38b186c0ad1b031902d55d932 # v2.7.1
+    uses: s-hirano-ist/s-templates/.github/workflows/osv-scanner.yaml@ab67d89f0bb8e0cacd9c808824b22cb09a06db3f
     with:
-      scan-args: |-
-        --lockfile=./bun.lock
-        --recursive
-        ./
+      lockfile: ./bun.lock

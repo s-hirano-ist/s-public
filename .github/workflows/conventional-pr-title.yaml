@@ -12,16 +12,4 @@ permissions: {}
 
 jobs:
   conventional-pr-title:
-    runs-on: ubuntu-26.04
-    timeout-minutes: 1
-    steps:
-      - name: Validate pull request title
-        env:
-          PR_TITLE: ${{ github.event.pull_request.title }}
-        run: |
-          pattern='^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)(\([^()]+\))?!?: [^[:space:]].*$'
-
-          if [[ ! "$PR_TITLE" =~ $pattern ]]; then
-            echo "::error title=Invalid pull request title::Expected <type>(<optional scope>)!: <subject>. Allowed types: feat, fix, docs, style, refactor, perf, test, build, ci, chore, revert."
-            exit 1
-          fi
+    uses: s-hirano-ist/s-templates/.github/workflows/conventional-pr-title.yaml@76f5b751ac79034777a86ac10a197fdef17bd868 # main
